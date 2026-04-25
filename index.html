@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Panduan Aktivitas Guru — Flashcard AR Kerangka Manusia | Assemblr EDU</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500&family=Playfair+Display:wght@700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   DESIGN: Clean Editorial / Teacher Guide
+   Warm white base · deep blue-navy + sky blue
+   Playfair Display headings · Plus Jakarta body
+   Professional but warm — teacher-facing doc
+   Structured like a high-end lesson plan mag
+═══════════════════════════════════════════ */
+:root{
+  --white:   #FFFFFF;
+  --snow:    #F8F9FC;
+  --mist:    #F0F4FA;
+  --mist2:   #E6EDF8;
+  --navy:    #0D2461;
+  --navy2:   #162F7A;
+  --blue:    #1A6BFF;
+  --blue2:   #0050E6;
+  --sky:     #4DA6FF;
+  --teal:    #00B8A9;
+  --teal2:   #009E91;
+  --amber:   #FF9500;
+  --amber2:  #E08500;
+  --rose:    #FF4D6D;
+  --rose2:   #E6365A;
+  --lime:    #52C41A;
+  --lime2:   #389E0D;
+  --violet:  #722ED1;
+  --violet2: #531DAB;
+
+  --ink:     #0A1628;
+  --ink2:    #1E3050;
+  --dim:     rgba(10,22,40,.55);
+  --muted:   rgba(10,22,40,.35);
+  --border:  rgba(10,22,40,.08);
+  --border2: rgba(10,22,40,.05);
+
+  --mono:    'DM Mono', monospace;
+  --serif:   'Playfair Display', serif;
+}
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Plus Jakarta Sans', sans-serif;
+  background:var(--snow);
+  color:var(--ink);
+  overflow-x:hidden;
+}
+
+/* Subtle grid overlay */
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    linear-gradient(rgba(10,22,40,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10,22,40,.025) 1px, transparent 1px);
+  background-size:48px 48px;
+}
+
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--mist);}
+::-webkit-scrollbar-thumb{background:var(--mist2);border-radius:3px;}
+
+/* ═══════════════════════════
+   TOPBAR
+═══════════════════════════ */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(248,249,252,.95);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border);
+  padding:0 48px;
+}
+.tb-in{
+  max-width:1100px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:12px 0;gap:14px;flex-wrap:wrap;
+}
+.tb-brand{display:flex;align-items:center;gap:12px;}
+.tb-logo img{height:22px;opacity:.8;}
+.tb-sep{width:1px;height:18px;background:var(--border);}
+.tb-doc{font-size:11px;font-weight:700;color:var(--dim);letter-spacing:.3px;}
+.tb-pills{display:flex;gap:6px;}
+.tp{
+  padding:4px 12px;border-radius:20px;font-size:10px;font-weight:700;
+  letter-spacing:.5px;border:1px solid;
+}
+.tp-blue{background:rgba(26,107,255,.08);border-color:rgba(26,107,255,.2);color:var(--blue2);}
+.tp-teal{background:rgba(0,184,169,.08);border-color:rgba(0,184,169,.2);color:var(--teal2);}
+.tp-amber{background:rgba(255,149,0,.08);border-color:rgba(255,149,0,.2);color:var(--amber2);}
+
+/* ═══════════════════════
+   HERO SECTION
+═══════════════════════ */
+.hero{
+  background:var(--navy);
+  position:relative;overflow:hidden;
+  padding:52px 48px 48px;
+}
+/* Decorative shapes */
+.hero::before{
+  content:'';position:absolute;top:-80px;right:-80px;
+  width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(77,166,255,.18),transparent 70%);
+}
+.hero::after{
+  content:'';position:absolute;bottom:-60px;left:20%;
+  width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,184,169,.12),transparent 70%);
+}
+/* Diagonal stripe */
+.hero-stripe{
+  position:absolute;inset:0;
+  background:repeating-linear-gradient(
+    -55deg,transparent,transparent 60px,
+    rgba(255,255,255,.015) 60px,rgba(255,255,255,.015) 61px
+  );
+}
+.hero-in{
+  max-width:1100px;margin:0 auto;
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start;
+}
+.hero-l{}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:4px 14px;
+  font-size:10px;font-weight:700;color:rgba(255,255,255,.7);
+  letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;
+}
+.hero-title{
+  font-family:var(--serif);
+  font-size:clamp(26px,3.2vw,44px);
+  font-weight:900;color:#fff;line-height:1.15;
+  margin-bottom:12px;
+}
+.hero-title .hl{color:var(--sky);}
+.hero-desc{font-size:14px;color:rgba(255,255,255,.6);line-height:1.8;max-width:520px;margin-bottom:22px;}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;}
+.hm{
+  display:flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);
+  border-radius:8px;padding:7px 14px;
+  font-size:12px;font-weight:600;color:rgba(255,255,255,.7);
+}
+.hm strong{color:#fff;}
+/* Flashcard preview box */
+.hero-r{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:16px;padding:18px;
+  width:220px;flex-shrink:0;
+}
+.hr-label{font-size:9px;font-weight:700;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px;}
+.flashcard-thumb{
+  background:linear-gradient(135deg,#1565C0,#1976D2);
+  border-radius:10px;border:1px solid rgba(255,255,255,.15);
+  padding:12px;text-align:center;
+}
+.ft-title{font-size:11px;font-weight:800;color:#fff;margin-bottom:8px;}
+.ft-skeleton{
+  background:rgba(255,255,255,.9);border-radius:8px;
+  height:90px;display:flex;align-items:center;justify-content:center;
+  font-size:28px;margin-bottom:8px;
+}
+.ft-qr{
+  background:rgba(255,255,255,.15);border-radius:6px;
+  padding:5px 10px;font-size:9px;font-weight:700;color:rgba(255,255,255,.7);
+  display:flex;align-items:center;gap:4px;
+}
+.ft-qr::before{content:'▣';font-size:12px;}
+.ar-badge{
+  background:var(--teal);color:#fff;
+  border-radius:20px;padding:3px 9px;
+  font-size:9px;font-weight:800;letter-spacing:1px;
+  display:inline-block;margin-top:6px;
+}
+
+/* ═══════════════════════
+   FLOW INDICATOR
+═══════════════════════ */
+.flow-bar{
+  background:var(--navy2);border-bottom:1px solid rgba(255,255,255,.06);
+  padding:0 48px;
+}
+.fb-in{
+  max-width:1100px;margin:0 auto;
+  display:flex;align-items:center;gap:0;overflow-x:auto;
+  scrollbar-width:none;padding:14px 0;
+}
+.fb-in::-webkit-scrollbar{display:none;}
+.flow-step{
+  display:flex;align-items:center;gap:10px;padding:8px 16px;
+  border-radius:8px;cursor:pointer;white-space:nowrap;
+  transition:background .2s;
+}
+.flow-step:hover{background:rgba(255,255,255,.06);}
+.flow-step.active{background:rgba(77,166,255,.15);}
+.fs-num{
+  width:24px;height:24px;border-radius:50%;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:800;color:rgba(255,255,255,.6);
+  flex-shrink:0;
+}
+.flow-step.active .fs-num{background:var(--blue);border-color:var(--blue2);color:#fff;}
+.fs-label{font-size:11px;font-weight:700;color:rgba(255,255,255,.5);}
+.flow-step.active .fs-label{color:#fff;}
+.flow-arrow{color:rgba(255,255,255,.15);font-size:14px;padding:0 4px;flex-shrink:0;}
+
+/* ═══════════════════════
+   MAIN BODY
+═══════════════════════ */
+.main{max-width:1100px;margin:0 auto;padding:40px 48px 80px;position:relative;z-index:1;}
+
+/* ═══ Section header ═══ */
+.sec-head{margin-bottom:28px;display:flex;align-items:flex-start;gap:16px;}
+.sh-num{
+  font-family:var(--serif);font-size:52px;font-weight:900;
+  line-height:1;color:var(--mist2);margin-top:-4px;
+  -webkit-text-stroke:1px var(--border);
+  flex-shrink:0;user-select:none;
+}
+.sh-info{}
+.sh-eyebrow{display:flex;align-items:center;gap:8px;margin-bottom:5px;}
+.sh-bar{width:24px;height:3px;border-radius:2px;flex-shrink:0;}
+.sh-tag{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:2px;}
+.sh-title{font-family:var(--serif);font-size:clamp(18px,2.2vw,26px);font-weight:800;color:var(--ink);line-height:1.2;margin-bottom:5px;}
+.sh-desc{font-size:13px;color:var(--dim);line-height:1.75;max-width:580px;}
+
+/* ═══ Overview card ═══ */
+.overview-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px;}
+.ov-card{
+  background:#fff;border-radius:14px;
+  border:1px solid var(--border);
+  padding:18px;position:relative;overflow:hidden;
+  transition:transform .2s,box-shadow .2s;
+}
+.ov-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(10,22,40,.1);}
+.ov-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--ov-c,var(--blue));}
+.ov-ico{font-size:24px;margin-bottom:8px;}
+.ov-val{font-family:var(--serif);font-size:22px;font-weight:900;color:var(--ink);line-height:1;margin-bottom:3px;}
+.ov-label{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;}
+
+/* ═══ Phase cards ═══ */
+.phase{
+  background:#fff;border-radius:20px;
+  border:1px solid var(--border);
+  overflow:hidden;margin-bottom:20px;
+  box-shadow:0 2px 12px rgba(10,22,40,.04);
+}
+.phase-header{
+  padding:20px 28px;
+  display:grid;grid-template-columns:auto 1fr auto;
+  align-items:center;gap:16px;
+  border-bottom:1px solid var(--border2);
+}
+.ph-accent{
+  width:52px;height:52px;border-radius:14px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;
+}
+.ph-info{}
+.ph-phase{font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:2px;margin-bottom:3px;}
+.ph-title{font-family:var(--serif);font-size:clamp(15px,1.8vw,20px);font-weight:800;color:var(--ink);}
+.ph-sub{font-size:11.5px;color:var(--muted);margin-top:2px;}
+.ph-time{
+  background:var(--mist);border:1px solid var(--border);
+  border-radius:10px;padding:8px 14px;text-align:center;flex-shrink:0;
+}
+.pht-val{font-family:var(--mono);font-size:18px;font-weight:600;color:var(--ink);line-height:1;}
+.pht-label{font-size:9px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;}
+
+.phase-body{padding:24px 28px;}
+
+/* ═══ Activity item ═══ */
+.act-list{display:flex;flex-direction:column;gap:14px;}
+.act-item{
+  display:grid;grid-template-columns:auto 1fr auto;
+  gap:14px;align-items:start;
+  background:var(--snow);border-radius:12px;
+  border:1px solid var(--border2);padding:16px 18px;
+  transition:border-color .2s;
+}
+.act-item:hover{border-color:var(--border);}
+.ai-step{
+  width:32px;height:32px;border-radius:10px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:800;color:#fff;
+  font-family:var(--mono);
+}
+.ai-body{}
+.ai-title{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:4px;line-height:1.3;}
+.ai-desc{font-size:12.5px;color:var(--dim);line-height:1.7;}
+.ai-note{
+  margin-top:8px;padding:8px 12px;border-radius:8px;
+  font-size:11.5px;font-weight:600;line-height:1.6;
+  display:flex;align-items:flex-start;gap:7px;
+}
+.ain-t{background:rgba(255,149,0,.07);border:1px solid rgba(255,149,0,.18);color:var(--amber2);}
+.ain-i{background:rgba(26,107,255,.06);border:1px solid rgba(26,107,255,.15);color:var(--blue2);}
+.ain-s{background:rgba(0,184,169,.06);border:1px solid rgba(0,184,169,.15);color:var(--teal2);}
+.ain-g{background:rgba(82,196,26,.06);border:1px solid rgba(82,196,26,.18);color:var(--lime2);}
+.ai-dur{
+  flex-shrink:0;
+  font-family:var(--mono);font-size:11px;font-weight:600;
+  color:var(--muted);white-space:nowrap;padding-top:2px;
+}
+
+/* ═══ AR Flow visual ═══ */
+.ar-flow{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:12px;margin-bottom:20px;
+}
+.arf-card{
+  background:var(--snow);border-radius:12px;
+  border:1px solid var(--border);
+  padding:18px 14px;text-align:center;
+  position:relative;
+  transition:all .2s;
+}
+.arf-card::after{
+  content:'→';position:absolute;right:-10px;top:50%;transform:translateY(-50%);
+  font-size:16px;color:var(--muted);z-index:1;
+}
+.arf-card:last-child::after{display:none;}
+.arf-ico{
+  width:50px;height:50px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin:0 auto 10px;
+  border:1px solid var(--border);
+}
+.arf-num{
+  font-size:9px;font-weight:800;color:var(--muted);
+  text-transform:uppercase;letter-spacing:1.5px;margin-bottom:4px;
+}
+.arf-title{font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:4px;line-height:1.3;}
+.arf-desc{font-size:11px;color:var(--dim);line-height:1.6;}
+
+/* ═══ Tulang table ═══ */
+.bone-table{
+  border:1px solid var(--border);border-radius:14px;overflow:hidden;
+  margin-bottom:16px;
+}
+.bt-head{
+  background:var(--navy);
+  display:grid;padding:11px 18px;
+}
+.bth{font-size:10px;font-weight:700;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.8px;}
+.bt-row{
+  display:grid;padding:11px 18px;
+  border-top:1px solid var(--border2);
+  background:#fff;align-items:center;
+  transition:background .15s;
+}
+.bt-row:hover{background:var(--mist);}
+.bone-name{font-size:13px;font-weight:700;color:var(--ink);}
+.bone-latin{font-size:11px;color:var(--muted);font-family:var(--mono);margin-top:1px;}
+.bone-loc{font-size:12px;color:var(--dim);line-height:1.5;}
+.bone-kode{
+  font-family:var(--mono);font-size:12.5px;font-weight:600;
+  color:var(--blue);background:rgba(26,107,255,.08);
+  padding:3px 10px;border-radius:6px;
+  border:1px solid rgba(26,107,255,.15);
+  display:inline-block;
+}
+.bone-jawab{
+  font-size:12px;font-weight:700;color:var(--teal2);
+  background:rgba(0,184,169,.07);
+  padding:4px 11px;border-radius:6px;
+  border:1px solid rgba(0,184,169,.2);
+}
+
+/* ═══ Gamification activities ═══ */
+.game-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px;}
+.game-card{
+  background:#fff;border-radius:16px;
+  border:1px solid var(--border);
+  padding:20px;position:relative;overflow:hidden;
+  transition:all .2s;
+}
+.game-card:hover{box-shadow:0 6px 24px rgba(10,22,40,.1);}
+.gc-accent{
+  position:absolute;top:0;left:0;right:0;height:4px;
+}
+.gc-head{display:flex;align-items:center;gap:10px;margin-bottom:12px;}
+.gc-ico{
+  width:40px;height:40px;border-radius:11px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;border:1px solid var(--border);
+}
+.gc-title{font-size:15px;font-weight:800;color:var(--ink);}
+.gc-sub{font-size:11px;color:var(--muted);}
+.gc-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;}
+.gc-tag{
+  padding:3px 9px;border-radius:20px;font-size:10px;font-weight:700;
+  background:var(--mist);border:1px solid var(--border);color:var(--dim);
+}
+.gc-desc{font-size:12.5px;color:var(--dim);line-height:1.7;}
+.gc-steps{display:flex;flex-direction:column;gap:6px;margin-top:10px;}
+.gs{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:var(--dim);line-height:1.5;}
+.gs-dot{width:16px;height:16px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:800;color:#fff;margin-top:1px;}
+
+/* ═══ Assessment rubric ═══ */
+.rubric-table{
+  border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:16px;
+}
+.rt-head{
+  background:var(--navy);display:grid;padding:11px 16px;
+}
+.rth{font-size:10px;font-weight:700;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.8px;}
+.rt-row{display:grid;padding:12px 16px;border-top:1px solid var(--border2);background:#fff;align-items:start;}
+.rt-row:hover{background:var(--mist);}
+.rtc{font-size:12.5px;color:var(--dim);line-height:1.6;}
+.rtc.label{font-weight:700;color:var(--ink);}
+.rtc.score{
+  font-family:var(--mono);font-size:14px;font-weight:600;
+  color:var(--blue);text-align:center;
+}
+.score-pill{
+  display:inline-block;padding:3px 10px;border-radius:20px;
+  font-family:var(--mono);font-size:12px;font-weight:600;
+}
+.sp-4{background:rgba(82,196,26,.1);border:1px solid rgba(82,196,26,.25);color:var(--lime2);}
+.sp-3{background:rgba(26,107,255,.08);border:1px solid rgba(26,107,255,.2);color:var(--blue2);}
+.sp-2{background:rgba(255,149,0,.08);border:1px solid rgba(255,149,0,.2);color:var(--amber2);}
+.sp-1{background:rgba(255,77,109,.08);border:1px solid rgba(255,77,109,.2);color:var(--rose2);}
+
+/* ═══ Differentiation table ═══ */
+.diff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:20px;}
+.diff-card{
+  background:#fff;border-radius:14px;border:1px solid var(--border);padding:18px;
+  position:relative;overflow:hidden;
+}
+.diff-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--dc,var(--blue));}
+.diff-level{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:2px;color:var(--dc,var(--blue));margin-bottom:6px;}
+.diff-title{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:10px;}
+.diff-items{display:flex;flex-direction:column;gap:6px;}
+.di{font-size:12px;color:var(--dim);line-height:1.55;display:flex;align-items:flex-start;gap:6px;}
+.di::before{content:'•';color:var(--dc,var(--blue));font-weight:900;flex-shrink:0;}
+
+/* ═══ Callout / info boxes ═══ */
+.callout{border-radius:12px;padding:16px 18px;margin:14px 0;display:flex;gap:12px;}
+.cl-blue{background:rgba(26,107,255,.05);border:1px solid rgba(26,107,255,.15);}
+.cl-teal{background:rgba(0,184,169,.05);border:1px solid rgba(0,184,169,.15);}
+.cl-amber{background:rgba(255,149,0,.06);border:1px solid rgba(255,149,0,.18);}
+.cl-lime{background:rgba(82,196,26,.05);border:1px solid rgba(82,196,26,.15);}
+.cl-violet{background:rgba(114,46,209,.05);border:1px solid rgba(114,46,209,.15);}
+.cal-ico{font-size:18px;flex-shrink:0;margin-top:1px;}
+.cal-t{font-size:13px;font-weight:800;color:var(--ink);margin-bottom:3px;}
+.cal-d{font-size:12.5px;color:var(--dim);line-height:1.7;}
+.cal-d strong{color:var(--ink);}
+
+/* ═══ Question bank ═══ */
+.qb-list{display:flex;flex-direction:column;gap:10px;margin-bottom:16px;}
+.qb-item{
+  background:#fff;border-radius:10px;border:1px solid var(--border);
+  padding:14px 18px;display:flex;align-items:flex-start;gap:12px;
+}
+.qb-n{
+  width:26px;height:26px;border-radius:8px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:800;color:#fff;background:var(--blue);
+}
+.qb-body{}
+.qb-q{font-size:13px;font-weight:700;color:var(--ink);line-height:1.55;margin-bottom:4px;}
+.qb-a{font-size:12px;color:var(--teal2);font-weight:600;}
+.qb-diff{
+  margin-left:auto;flex-shrink:0;
+  padding:2px 9px;border-radius:20px;font-size:9.5px;font-weight:700;
+}
+
+/* ═══ Teacher tips sidebar ═══ */
+.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px;}
+.tip-card{
+  background:#fff;border-radius:12px;border:1px solid var(--border);padding:16px;
+  display:flex;align-items:flex-start;gap:10px;
+}
+.tc-ico{font-size:20px;flex-shrink:0;}
+.tc-body .tc-t{font-size:13px;font-weight:800;color:var(--ink);margin-bottom:4px;}
+.tc-body .tc-d{font-size:12px;color:var(--dim);line-height:1.65;}
+
+/* ═══ Footer ═══ */
+.footer{
+  background:var(--navy);padding:20px 48px;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  position:relative;z-index:1;
+}
+.fl img{height:20px;filter:brightness(0) invert(1);opacity:.55;}
+.fl-s{font-size:10px;color:rgba(255,255,255,.3);margin-top:3px;}
+.fr{font-size:10px;color:rgba(255,255,255,.3);}
+
+/* Divider */
+.divider{height:1px;background:var(--border);margin:32px 0;}
+
+/* Print notice */
+.print-notice{
+  background:rgba(114,46,209,.05);border:1px solid rgba(114,46,209,.2);
+  border-radius:10px;padding:12px 16px;margin-bottom:28px;
+  display:flex;align-items:center;gap:10px;
+  font-size:12px;color:var(--violet2);font-weight:600;
+}
+
+/* Tab nav */
+.tab-nav{
+  display:flex;gap:4px;background:var(--mist);
+  border-radius:12px;padding:4px;
+  margin-bottom:24px;flex-wrap:wrap;
+}
+.tab{
+  padding:9px 20px;border-radius:9px;font-size:12px;font-weight:700;
+  cursor:pointer;border:none;background:transparent;
+  color:var(--muted);transition:all .2s;
+  font-family:'Plus Jakarta Sans',sans-serif;
+}
+.tab:hover{color:var(--ink);background:rgba(10,22,40,.04);}
+.tab.on{background:#fff;color:var(--navy);box-shadow:0 1px 6px rgba(10,22,40,.08);}
+
+.tab-page{display:none;}
+.tab-page.on{display:block;}
+
+/* Responsive */
+@media(max-width:860px){
+  .topbar,.hero,.flow-bar,.main,.footer{padding-left:20px;padding-right:20px;}
+  .hero-in{grid-template-columns:1fr;}
+  .hero-r{display:none;}
+  .overview-grid{grid-template-columns:1fr 1fr;}
+  .ar-flow{grid-template-columns:1fr 1fr;}
+  .game-grid,.diff-grid,.tips-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ TOPBAR ═══ -->
+<div class="topbar">
+  <div class="tb-in">
+    <div class="tb-brand">
+      <div class="tb-logo"><img src="https://cdn.prod.website-files.com/5df8a0c2f731a2a56ae02cf9/6840bbe025891fbaf89b12b3_logo.png" alt="Assemblr EDU"></div>
+      <div class="tb-sep"></div>
+      <div class="tb-doc">Panduan Aktivitas Guru · Flashcard AR</div>
+    </div>
+    <div class="tb-pills">
+      <span class="tp tp-blue">🦴 Rangka Manusia</span>
+      <span class="tp tp-teal">IPA · SMP/SD</span>
+      <span class="tp tp-amber">Panduan Guru</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<div class="hero">
+  <div class="hero-stripe"></div>
+  <div class="hero-in">
+    <div class="hero-l">
+      <div class="hero-kicker">📋 Panduan Aktivitas Guru — Assemblr EDU</div>
+      <h1 class="hero-title">
+        Aktivitas Kelas Berbasis<br>
+        <span class="hl">Flashcard AR Kerangka</span><br>
+        Manusia 3D
+      </h1>
+      <p class="hero-desc">Panduan lengkap untuk guru dalam merancang dan melaksanakan pembelajaran aktif menggunakan Flashcard AR Assemblr EDU. Mulai dari persiapan, alur aktivitas kelas, hingga penilaian — semua tersedia di sini.</p>
+      <div class="hero-meta">
+        <div class="hm">⏱ Durasi Total <strong>80 menit</strong></div>
+        <div class="hm">👥 Kelas <strong>SD/SMP</strong></div>
+        <div class="hm">🦴 Materi <strong>Rangka Manusia</strong></div>
+        <div class="hm">📱 Flashcard AR <strong>Scan QR → 3D/AR</strong></div>
+      </div>
+    </div>
+    <div class="hero-r">
+      <div class="hr-label">Flashcard AR yang Digunakan</div>
+      <div class="flashcard-thumb">
+        <div class="ft-title">Lembar Kerja Peserta Didik</div>
+        <div class="ft-skeleton">💀</div>
+        <div class="ft-qr">SCAN ME → 3D Muncul!</div>
+        <div class="ar-badge">AR Enabled ✓</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FLOW INDICATOR ═══ -->
+<div class="flow-bar">
+  <div class="fb-in">
+    <div class="flow-step active" onclick="showTab('persiapan',this)">
+      <div class="fs-num">1</div>
+      <div class="fs-label">Persiapan Guru</div>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="flow-step" onclick="showTab('alur',this)">
+      <div class="fs-num">2</div>
+      <div class="fs-label">Alur Aktivitas</div>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="flow-step" onclick="showTab('aktivitas',this)">
+      <div class="fs-num">3</div>
+      <div class="fs-label">Aktivitas Seru Siswa</div>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="flow-step" onclick="showTab('penilaian',this)">
+      <div class="fs-num">4</div>
+      <div class="fs-label">Penilaian & Rubrik</div>
+    </div>
+    <div class="flow-arrow">›</div>
+    <div class="flow-step" onclick="showTab('tips',this)">
+      <div class="fs-num">5</div>
+      <div class="fs-label">Tips Guru</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MAIN ═══ -->
+<div class="main">
+
+  <!-- TAB NAV (mobile friendly) -->
+  <div class="tab-nav">
+    <button class="tab on" onclick="showTab('persiapan',this)">🗂️ Persiapan</button>
+    <button class="tab" onclick="showTab('alur',this)">📋 Alur Aktivitas</button>
+    <button class="tab" onclick="showTab('aktivitas',this)">🎮 Aktivitas Siswa</button>
+    <button class="tab" onclick="showTab('penilaian',this)">📊 Penilaian</button>
+    <button class="tab" onclick="showTab('tips',this)">💡 Tips Guru</button>
+  </div>
+
+<!-- ════════════════════════════════════════
+   TAB 1 — PERSIAPAN GURU
+════════════════════════════════════════ -->
+<div class="tab-page on" id="tab-persiapan">
+
+  <div class="sec-head">
+    <div class="sh-num">01</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--blue)"></div><div class="sh-tag" style="color:var(--blue)">Sebelum Kelas Dimulai</div></div>
+      <div class="sh-title">Persiapan Guru H-1 & Saat Kelas</div>
+      <div class="sh-desc">Checklist lengkap yang perlu disiapkan guru agar aktivitas Flashcard AR berjalan lancar dan maksimal.</div>
+    </div>
+  </div>
+
+  <!-- Overview -->
+  <div class="overview-grid">
+    <div class="ov-card" style="--ov-c:var(--blue)">
+      <div class="ov-ico">⏱</div>
+      <div class="ov-val">80'</div>
+      <div class="ov-label">Total Durasi</div>
+    </div>
+    <div class="ov-card" style="--ov-c:var(--teal)">
+      <div class="ov-ico">👥</div>
+      <div class="ov-val">2–4</div>
+      <div class="ov-label">Siswa/Kelompok</div>
+    </div>
+    <div class="ov-card" style="--ov-c:var(--amber)">
+      <div class="ov-ico">🦴</div>
+      <div class="ov-val">8</div>
+      <div class="ov-label">Tulang Dipelajari</div>
+    </div>
+    <div class="ov-card" style="--ov-c:var(--lime)">
+      <div class="ov-ico">📱</div>
+      <div class="ov-val">AR</div>
+      <div class="ov-label">Flashcard 3D/AR</div>
+    </div>
+  </div>
+
+  <!-- Alur AR -->
+  <div style="margin-bottom:6px;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:1.5px;">Cara Kerja Flashcard AR — Pahami Ini Dahulu</div>
+  <div class="ar-flow" style="margin-bottom:24px;">
+    <div class="arf-card">
+      <div class="arf-ico" style="background:rgba(26,107,255,.08);border-color:rgba(26,107,255,.15);">🖨️</div>
+      <div class="arf-num">Langkah 1</div>
+      <div class="arf-title">Cetak Flashcard AR</div>
+      <div class="arf-desc">Print flashcard LKPD yang mengandung kode QR Assemblr EDU</div>
+    </div>
+    <div class="arf-card">
+      <div class="arf-ico" style="background:rgba(255,149,0,.08);border-color:rgba(255,149,0,.15);">📱</div>
+      <div class="arf-num">Langkah 2</div>
+      <div class="arf-title">Scan QR dengan Assemblr EDU</div>
+      <div class="arf-desc">Siswa buka aplikasi → tap ikon scan → arahkan ke QR code flashcard</div>
+    </div>
+    <div class="arf-card">
+      <div class="arf-ico" style="background:rgba(0,184,169,.08);border-color:rgba(0,184,169,.15);">🦴</div>
+      <div class="arf-num">Langkah 3</div>
+      <div class="arf-title">Kerangka 3D Muncul di AR</div>
+      <div class="arf-desc">Model kerangka manusia 3D muncul di atas flashcard, bisa diputar & diperbesar</div>
+    </div>
+    <div class="arf-card">
+      <div class="arf-ico" style="background:rgba(82,196,26,.08);border-color:rgba(82,196,26,.15);">✏️</div>
+      <div class="arf-num">Langkah 4</div>
+      <div class="arf-title">Isi Nama Tulang di LKPD</div>
+      <div class="arf-desc">Siswa mengamati model AR dan melengkapi huruf yang hilang di flashcard</div>
+    </div>
+  </div>
+
+  <!-- H-1 Checklist -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(26,107,255,.1);border:1px solid rgba(26,107,255,.15);">📋</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--blue)">Persiapan H-1</div>
+        <div class="ph-title">Yang Perlu Disiapkan Satu Hari Sebelum</div>
+        <div class="ph-sub">Pastikan semua item ini sudah siap sebelum hari H</div>
+      </div>
+      <div class="ph-time"><div class="pht-val">H−1</div><div class="pht-label">Hari Sebelum</div></div>
+    </div>
+    <div class="phase-body">
+      <div class="act-list">
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--blue)">1</div>
+          <div class="ai-body">
+            <div class="ai-title">📱 Siapkan Perangkat & Pastikan Aplikasi Assemblr EDU Terinstal</div>
+            <div class="ai-desc">Minta siswa menginstal Assemblr EDU di smartphone masing-masing (iOS/Android, gratis) sehari sebelum pembelajaran. Uji coba scan QR minimal 1 kali untuk memastikan berfungsi.</div>
+            <div class="ai-note ain-t">⚠️ Jika ada siswa yang tidak punya smartphone, siapkan skema bergantian: 1 HP untuk 2–3 siswa, atau gunakan tablet/HP sekolah.</div>
+          </div>
+          <div class="ai-dur">15 mnt</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--teal)">2</div>
+          <div class="ai-body">
+            <div class="ai-title">🖨️ Cetak Flashcard AR dalam Kualitas Baik</div>
+            <div class="ai-desc">Print flashcard LKPD minimal ukuran A5 (lebih besar = AR lebih stabil). Gunakan kertas tebal (100 gsm+) agar tidak mudah kusut. Satu flashcard per siswa atau per kelompok (2 siswa). QR code harus jernih dan tidak buram.</div>
+            <div class="ai-note ain-i">💡 Tips: Laminasi flashcard agar tahan lama dan bisa digunakan berulang kali. Simpan setelah kelas berakhir.</div>
+          </div>
+          <div class="ai-dur">Print</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--amber)">3</div>
+          <div class="ai-body">
+            <div class="ai-title">🌐 Pastikan Koneksi Internet di Kelas</div>
+            <div class="ai-desc">Assemblr EDU membutuhkan koneksi internet untuk load model 3D. Cek WiFi kelas atau koordinasi dengan admin sekolah. Alternatif: download model offline terlebih dahulu di rumah (jika fitur tersedia).</div>
+            <div class="ai-note ain-s">✓ Solusi darurat: Buat hotspot dari HP guru jika WiFi sekolah tidak stabil.</div>
+          </div>
+          <div class="ai-dur">Cek</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--violet)">4</div>
+          <div class="ai-body">
+            <div class="ai-title">📺 Siapkan IFP atau Proyektor untuk Demo Awal</div>
+            <div class="ai-desc">Sambungkan HP/tablet guru ke IFP atau proyektor. Tampilkan demo scan QR → AR muncul di layar besar agar semua siswa bisa melihat cara kerja Flashcard AR sebelum mencoba sendiri.</div>
+            <div class="ai-note ain-i">💡 Gunakan screen mirror (Miracast/AirPlay) untuk menampilkan layar HP ke IFP secara real-time.</div>
+          </div>
+          <div class="ai-dur">Setup</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--lime)">5</div>
+          <div class="ai-body">
+            <div class="ai-title">📂 Siapkan Materi Pendukung & Classroom Digital</div>
+            <div class="ai-desc">Buka Assemblr EDU Classroom → buat kelas baru → generate kode kelas untuk siswa. Siapkan kunci jawaban tulang untuk digunakan saat evaluasi. Siapkan lembar penilaian/rubrik.</div>
+          </div>
+          <div class="ai-dur">10 mnt</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kunci Jawaban Flashcard -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(0,184,169,.1);border:1px solid rgba(0,184,169,.15);">🦴</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--teal)">Referensi Materi</div>
+        <div class="ph-title">Kunci Jawaban Flashcard AR — Nama Tulang Kerangka</div>
+        <div class="ph-sub">Gunakan untuk pengecekan hasil kerja siswa dan persiapan mengajar</div>
+      </div>
+    </div>
+    <div class="phase-body">
+      <div class="bone-table">
+        <div class="bt-head" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div class="bth">Nama Tulang (Indonesia)</div>
+          <div class="bth">Nama Latin</div>
+          <div class="bth">Lokasi pada Tubuh</div>
+          <div class="bth">Kode Flashcard</div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Tengkorak</div></div>
+          <div><div class="bone-latin">Cranium</div></div>
+          <div class="bone-loc">Bagian kepala — melindungi otak</div>
+          <div><div class="bone-kode">T_NG__RAK</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Tulang Rusuk / Iga</div></div>
+          <div><div class="bone-latin">Costa</div></div>
+          <div class="bone-loc">Dada — melindungi jantung & paru-paru</div>
+          <div><div class="bone-kode">T_L_NG L_NG_N</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Tulang Belakang</div></div>
+          <div><div class="bone-latin">Columna vertebralis</div></div>
+          <div class="bone-loc">Punggung — penyangga tubuh & saraf</div>
+          <div><div class="bone-kode">T_L_NG I__</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Panggul</div></div>
+          <div><div class="bone-latin">Pelvis</div></div>
+          <div class="bone-loc">Pinggang bawah — penghubung badan & kaki</div>
+          <div><div class="bone-kode">P__VI_</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Femur (Tulang Paha)</div></div>
+          <div><div class="bone-latin">Femur</div></div>
+          <div class="bone-loc">Paha — tulang terpanjang & terkuat</div>
+          <div><div class="bone-kode">F_M_R</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Fibula & Tibia</div></div>
+          <div><div class="bone-latin">Fibula & Tibia</div></div>
+          <div class="bone-loc">Betis & tulang kering — bagian bawah kaki</div>
+          <div><div class="bone-kode">F___LA & T__IA</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Tulang Dada</div></div>
+          <div><div class="bone-latin">Sternum</div></div>
+          <div class="bone-loc">Tengah dada — tempat rusuk menempel</div>
+          <div><div class="bone-kode">Dari AR anotasi</div></div>
+        </div>
+        <div class="bt-row" style="grid-template-columns:1fr 120px 1fr 100px;">
+          <div><div class="bone-name">Humerus (Lengan Atas)</div></div>
+          <div><div class="bone-latin">Humerus</div></div>
+          <div class="bone-loc">Lengan atas — dari bahu ke siku</div>
+          <div><div class="bone-kode">Dari AR anotasi</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════════════════════════════════════
+   TAB 2 — ALUR AKTIVITAS 80 MENIT
+════════════════════════════════════════ -->
+<div class="tab-page" id="tab-alur">
+
+  <div class="sec-head">
+    <div class="sh-num">02</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--teal)"></div><div class="sh-tag" style="color:var(--teal)">Alur Pembelajaran</div></div>
+      <div class="sh-title">Timeline Aktivitas Kelas — 80 Menit</div>
+      <div class="sh-desc">Rencana pembelajaran terstruktur dari pembukaan hingga penutup, dengan integrasi Flashcard AR di setiap fase.</div>
+    </div>
+  </div>
+
+  <!-- FASE 1 -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(255,149,0,.1);border:1px solid rgba(255,149,0,.15);">🎬</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--amber)">Fase 1 — Pembukaan & Apersepsi</div>
+        <div class="ph-title">Bangkitkan Rasa Ingin Tahu Siswa</div>
+        <div class="ph-sub">Guru memperkenalkan Flashcard AR dan memancing keingintahuan</div>
+      </div>
+      <div class="ph-time"><div class="pht-val">10'</div><div class="pht-label">Menit 0–10</div></div>
+    </div>
+    <div class="phase-body">
+      <div class="act-list">
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--amber)">①</div>
+          <div class="ai-body">
+            <div class="ai-title">Tunjukkan Flashcard AR di IFP tanpa penjelasan dulu</div>
+            <div class="ai-desc">Tampilkan flashcard LKPD di layar besar. Tanya: <em>"Menurut kalian, ini kertas biasa atau ada sesuatu yang tersembunyi di dalamnya?"</em> Biarkan siswa menebak. Ini memancing rasa ingin tahu (curiosity gap).</div>
+            <div class="ai-note ain-t">💬 Pertanyaan pemantik: "Pernah lihat tulang manusia asli? Ada berapa tulang dalam tubuh manusia? Ada yang tahu?"</div>
+          </div>
+          <div class="ai-dur">3'</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--amber)">②</div>
+          <div class="ai-body">
+            <div class="ai-title">Demo LIVE — Scan QR di depan kelas, kerangka 3D muncul di IFP!</div>
+            <div class="ai-desc">Guru scan QR flashcard menggunakan HP yang terhubung ke IFP. Kerangka manusia 3D muncul! Putar, perbesar, tunjukkan detail. Reaksi siswa biasanya langsung "Wah!" — gunakan momen ini untuk masuk ke materi.</div>
+            <div class="ai-note ain-s">✓ Momen WOW: Putar kerangka 360°, zoom ke tengkorak, lalu tanya "Nah, bagian ini namanya apa ya?"</div>
+          </div>
+          <div class="ai-dur">4'</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--amber)">③</div>
+          <div class="ai-body">
+            <div class="ai-title">Sampaikan Tujuan & Misi Hari Ini</div>
+            <div class="ai-desc">Jelaskan bahwa hari ini siswa akan menjadi <strong>"Detektif Rangka"</strong> — bertugas melengkapi nama-nama tulang yang hilang di flashcard menggunakan petunjuk dari model AR 3D Assemblr EDU. Bagikan flashcard ke tiap siswa/kelompok.</div>
+          </div>
+          <div class="ai-dur">3'</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FASE 2 -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(0,184,169,.1);border:1px solid rgba(0,184,169,.15);">🔍</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--teal)">Fase 2 — Eksplorasi AR</div>
+        <div class="ph-title">Siswa Scan & Jelajahi Kerangka 3D</div>
+        <div class="ph-sub">Aktivitas utama: eksplorasi mandiri/kelompok dengan Flashcard AR</div>
+      </div>
+      <div class="ph-time"><div class="pht-val">25'</div><div class="pht-label">Menit 10–35</div></div>
+    </div>
+    <div class="phase-body">
+      <div class="act-list">
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--teal)">①</div>
+          <div class="ai-body">
+            <div class="ai-title">Siswa Buka Assemblr EDU & Scan QR Flashcard</div>
+            <div class="ai-desc">Siswa membuka aplikasi Assemblr EDU di HP masing-masing → tap ikon scan di homepage → arahkan kamera ke QR code di flashcard. Kerangka 3D muncul di atas kertas! Siswa memutar, memperbesar, dan mengeksplorasi secara bebas selama 5 menit pertama.</div>
+            <div class="ai-note ain-i">💡 Jika ada yang kesulitan scan: pastikan kamera fokus dan cahaya cukup. QR harus kelihatan penuh di layar sebelum di-scan.</div>
+          </div>
+          <div class="ai-dur">5'</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--teal)">②</div>
+          <div class="ai-body">
+            <div class="ai-title">Tap Setiap Tulang → Baca Nama & Keterangan</div>
+            <div class="ai-desc">Arahkan siswa untuk: tap setiap bagian tulang → baca nama yang muncul → cocokkan dengan kode yang ada di flashcard (misal: T_NG__RAK → Tengkorak). Siswa boleh zoom in untuk melihat detail dan anotasi lebih jelas.</div>
+            <div class="ai-note ain-g">✅ Goal: Siswa menemukan nama tulang SENDIRI dari AR, bukan dari teks buku. Biarkan mereka bereksplorasi!</div>
+          </div>
+          <div class="ai-dur">15'</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--teal)">③</div>
+          <div class="ai-body">
+            <div class="ai-title">Isi Kode Tulang di Flashcard LKPD</div>
+            <div class="ai-desc">Sambil melihat AR, siswa melengkapi huruf-huruf yang hilang pada flashcard cetak mereka. Contoh: melihat "Femur" di AR → menulis F_M_R di flashcard → F<strong>E</strong>M<strong>U</strong>R. Ini melatih observasi + literasi ilmiah sekaligus.</div>
+          </div>
+          <div class="ai-dur">5'</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FASE 3 -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(114,46,209,.1);border:1px solid rgba(114,46,209,.15);">🎮</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--violet)">Fase 3 — Aktivitas Pendalaman</div>
+        <div class="ph-title">Game & Aktivitas Kolaboratif Siswa</div>
+        <div class="ph-sub">Penguatan konsep melalui permainan berbasis AR dan diskusi kelompok</div>
+      </div>
+      <div class="ph-time"><div class="pht-val">30'</div><div class="pht-label">Menit 35–65</div></div>
+    </div>
+    <div class="phase-body">
+      <div class="callout cl-violet">
+        <div class="cal-ico">🎯</div>
+        <div>
+          <div class="cal-t">Di fase ini, pilih 2–3 aktivitas dari Tab "Aktivitas Siswa"</div>
+          <div class="cal-d">Guru bisa memilih kombinasi aktivitas sesuai kondisi kelas, waktu, dan perangkat yang tersedia. Setiap aktivitas dirancang saling melengkapi dan semakin mendalamkan pemahaman siswa tentang rangka manusia.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FASE 4 -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(26,107,255,.1);border:1px solid rgba(26,107,255,.15);">🏁</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--blue)">Fase 4 — Presentasi & Penutup</div>
+        <div class="ph-title">Presentasi Temuan & Konfirmasi Guru</div>
+        <div class="ph-sub">Siswa berbagi hasil, guru meluruskan, refleksi bersama</div>
+      </div>
+      <div class="ph-time"><div class="pht-val">15'</div><div class="pht-label">Menit 65–80</div></div>
+    </div>
+    <div class="phase-body">
+      <div class="act-list">
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--blue)">①</div>
+          <div class="ai-body">
+            <div class="ai-title">Presentasi Singkat per Kelompok (1–2 mnt/kelompok)</div>
+            <div class="ai-desc">Satu perwakilan kelompok maju, scan flashcard di depan kelas → kerangka AR muncul di IFP → tunjuk dan sebutkan nama 2–3 tulang yang sudah dilengkapi. Siswa lain menanggapi atau mengoreksi.</div>
+          </div>
+          <div class="ai-dur">8'</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--blue)">②</div>
+          <div class="ai-body">
+            <div class="ai-title">Guru Konfirmasi & Hubungkan ke Kehidupan Nyata</div>
+            <div class="ai-desc">Tampilkan jawaban lengkap di IFP. Koreksi yang salah. Tambahkan fakta menarik: <em>"Femur adalah tulang terpanjang dan terkuat di tubuh — bahkan lebih kuat dari beton!"</em> atau <em>"Bayi lahir dengan 270 tulang, orang dewasa punya 206 — kenapa bisa berkurang?"</em></div>
+            <div class="ai-note ain-t">💡 Pertanyaan penutup: "Nah, sekarang coba pegang tulang rusuk kalian sendiri — bisa terasa? Ada berapa pasang yang bisa kalian hitung?"</div>
+          </div>
+          <div class="ai-dur">5'</div>
+        </div>
+        <div class="act-item">
+          <div class="ai-step" style="background:var(--blue)">③</div>
+          <div class="ai-body">
+            <div class="ai-title">Refleksi & Upload ke Assemblr Classroom</div>
+            <div class="ai-desc">Siswa foto hasil flashcard yang sudah diisi → upload ke Classroom Assemblr EDU (atau kirim ke WA grup/Google Classroom). Guru menutup dengan apresiasi dan preview materi berikutnya.</div>
+          </div>
+          <div class="ai-dur">2'</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════════════════════════════════════
+   TAB 3 — AKTIVITAS SERU SISWA
+════════════════════════════════════════ -->
+<div class="tab-page" id="tab-aktivitas">
+
+  <div class="sec-head">
+    <div class="sh-num">03</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--violet)"></div><div class="sh-tag" style="color:var(--violet)">Aktivitas Pendalaman</div></div>
+      <div class="sh-title">6 Aktivitas Seru — Pilih Sesuai Kondisi Kelas</div>
+      <div class="sh-desc">Berbagai aktivitas kreatif dan kolaboratif yang menghubungkan Flashcard AR dengan pembelajaran aktif. Guru dapat memilih 2–3 aktivitas yang paling sesuai.</div>
+    </div>
+  </div>
+
+  <div class="game-grid">
+
+    <!-- AKTIVITAS 1 -->
+    <div class="game-card">
+      <div class="gc-accent" style="background:linear-gradient(90deg,var(--teal),var(--blue))"></div>
+      <div class="gc-head">
+        <div class="gc-ico" style="background:rgba(0,184,169,.1);border-color:rgba(0,184,169,.2);">🏆</div>
+        <div>
+          <div class="gc-title">1. Lomba Detektif Rangka</div>
+          <div class="gc-sub">Kompetisi kelompok · 15 menit · AR + Flashcard</div>
+        </div>
+      </div>
+      <div class="gc-desc">Kelompok berlomba siapa paling cepat dan benar melengkapi semua kode tulang di flashcard menggunakan petunjuk dari AR Assemblr EDU. Kelompok pertama yang selesai dan benar mendapat poin tertinggi.</div>
+      <div class="gc-steps">
+        <div class="gs"><div class="gs-dot" style="background:var(--teal)">1</div>Bagikan flashcard ke tiap kelompok (2–4 siswa)</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--teal)">2</div>Satu HP per kelompok untuk scan AR</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--teal)">3</div>Mulai hitungan waktu — 8 menit</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--teal)">4</div>Kelompok selesai angkat tangan → guru cek jawaban</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--teal)">5</div>Skor: Benar+Cepat = Poin tertinggi</div>
+      </div>
+      <div class="gc-tags">
+        <div class="gc-tag">⏱ 15 menit</div>
+        <div class="gc-tag">👥 Kelompok</div>
+        <div class="gc-tag">🏅 Kompetisi</div>
+        <div class="gc-tag">📱 AR Wajib</div>
+      </div>
+    </div>
+
+    <!-- AKTIVITAS 2 -->
+    <div class="game-card">
+      <div class="gc-accent" style="background:linear-gradient(90deg,var(--amber),var(--rose))"></div>
+      <div class="gc-head">
+        <div class="gc-ico" style="background:rgba(255,149,0,.1);border-color:rgba(255,149,0,.2);">🎙️</div>
+        <div>
+          <div class="gc-title">2. Tebak Tulang — Hot Seat!</div>
+          <div class="gc-sub">Permainan kelas besar · 10 menit · Lisan + AR</div>
+        </div>
+      </div>
+      <div class="gc-desc">Satu siswa duduk membelakangi layar IFP. Guru menampilkan kerangka AR di IFP dan menunjuk satu tulang. Teman-teman memberi petunjuk tanpa menyebut nama tulang — siswa Hot Seat harus menebak.</div>
+      <div class="gc-steps">
+        <div class="gs"><div class="gs-dot" style="background:var(--amber)">1</div>Guru tampilkan kerangka AR di IFP (scan flashcard)</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--amber)">2</div>Pilih 1 siswa duduk Hot Seat (membelakangi layar)</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--amber)">3</div>Guru tunjuk tulang di AR → kelas beri petunjuk: "Ini melindungi otakmu!" / "Ini yang paling panjang!"</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--amber)">4</div>Siswa Hot Seat menebak nama tulang</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--amber)">5</div>Benar = skor, ganti siswa berikutnya</div>
+      </div>
+      <div class="gc-tags">
+        <div class="gc-tag">⏱ 10 menit</div>
+        <div class="gc-tag">🎭 Kelas besar</div>
+        <div class="gc-tag">📺 IFP/Proyektor</div>
+        <div class="gc-tag">🗣️ Komunikasi</div>
+      </div>
+    </div>
+
+    <!-- AKTIVITAS 3 -->
+    <div class="game-card">
+      <div class="gc-accent" style="background:linear-gradient(90deg,var(--violet),#9B59B6)"></div>
+      <div class="gc-head">
+        <div class="gc-ico" style="background:rgba(114,46,209,.1);border-color:rgba(114,46,209,.2);">🎨</div>
+        <div>
+          <div class="gc-title">3. Buat Flashcard AR Versi Sendiri!</div>
+          <div class="gc-sub">Proyek kreatif · 20 menit · Editor Assemblr EDU</div>
+        </div>
+      </div>
+      <div class="gc-desc">Siswa membuat flashcard kerangka versi mereka sendiri menggunakan Editor Assemblr EDU. Tambahkan 3–5 tulang, beri label, warnai berbeda-beda, dan publish. QR akan terbentuk otomatis — bisa di-scan teman!</div>
+      <div class="gc-steps">
+        <div class="gs"><div class="gs-dot" style="background:var(--violet)">1</div>Buka Editor Assemblr EDU → pilih objek kerangka dari Edu Kits</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--violet)">2</div>Tambahkan label pada minimal 5 tulang berbeda</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--violet)">3</div>Gunakan warna berbeda untuk tulang berbeda kelompok</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--violet)">4</div>Publish → copy QR/link → kirim ke Classroom guru</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--violet)">5</div>Tukar QR dengan teman → scan karya teman!</div>
+      </div>
+      <div class="gc-tags">
+        <div class="gc-tag">⏱ 20 menit</div>
+        <div class="gc-tag">🔧 Editor AR</div>
+        <div class="gc-tag">🎯 Proyek</div>
+        <div class="gc-tag">💡 Kreatif</div>
+      </div>
+    </div>
+
+    <!-- AKTIVITAS 4 -->
+    <div class="game-card">
+      <div class="gc-accent" style="background:linear-gradient(90deg,var(--lime),var(--teal))"></div>
+      <div class="gc-head">
+        <div class="gc-ico" style="background:rgba(82,196,26,.1);border-color:rgba(82,196,26,.2);">🏃</div>
+        <div>
+          <div class="gc-title">4. AR Treasure Hunt — Berburu Tulang!</div>
+          <div class="gc-sub">Aktivitas bergerak · 15 menit · AR + Ruang Kelas</div>
+        </div>
+      </div>
+      <div class="gc-desc">Guru menempel beberapa flashcard di berbagai sudut ruang kelas atau lorong sekolah. Siswa berkelompok mencari, scan setiap flashcard, lalu mencatat nama tulang yang ditemukan pada lembar observasi mereka.</div>
+      <div class="gc-steps">
+        <div class="gs"><div class="gs-dot" style="background:var(--lime)">1</div>Tempel 6–8 flashcard di lokasi berbeda (meja, tembok, pintu)</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--lime)">2</div>Tiap flashcard menampilkan 1–2 tulang berbeda saat di-scan</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--lime)">3</div>Kelompok berjalan, scan semua flashcard dalam 10 menit</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--lime)">4</div>Catat nama + fungsi tulang di lembar observasi</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--lime)">5</div>Kembali ke kelas → bandingkan temuan antar kelompok</div>
+      </div>
+      <div class="gc-tags">
+        <div class="gc-tag">⏱ 15 menit</div>
+        <div class="gc-tag">🏃 Bergerak</div>
+        <div class="gc-tag">🗺️ Berkeliling</div>
+        <div class="gc-tag">👥 Kelompok</div>
+      </div>
+    </div>
+
+    <!-- AKTIVITAS 5 -->
+    <div class="game-card">
+      <div class="gc-accent" style="background:linear-gradient(90deg,var(--blue),var(--violet))"></div>
+      <div class="gc-head">
+        <div class="gc-ico" style="background:rgba(26,107,255,.1);border-color:rgba(26,107,255,.2);">🧩</div>
+        <div>
+          <div class="gc-title">5. Puzzle Tulang — Susun yang Benar!</div>
+          <div class="gc-sub">Aktivitas tanpa HP · 10 menit · Gambar + Tempel</div>
+        </div>
+      </div>
+      <div class="gc-desc">Guru menyiapkan potongan gambar tulang yang diacak. Siswa menyusun potongan tersebut menjadi kerangka utuh di atas kertas besar, lalu verifikasi kebenaran urutan dengan scan flashcard AR. Cocok sebagai aktivitas alternatif jika HP terbatas.</div>
+      <div class="gc-steps">
+        <div class="gs"><div class="gs-dot" style="background:var(--blue)">1</div>Siapkan gambar tulang tercetak — potong acak</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--blue)">2</div>Kelompok susun potongan → tempel di kertas besar</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--blue)">3</div>Beri label nama tiap tulang dengan spidol</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--blue)">4</div>Verifikasi: scan flashcard AR → bandingkan dengan susunan</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--blue)">5</div>Koreksi yang salah menggunakan bukti AR</div>
+      </div>
+      <div class="gc-tags">
+        <div class="gc-tag">⏱ 10 menit</div>
+        <div class="gc-tag">✂️ Motorik</div>
+        <div class="gc-tag">🔍 Verifikasi AR</div>
+        <div class="gc-tag">📄 Offline-friendly</div>
+      </div>
+    </div>
+
+    <!-- AKTIVITAS 6 -->
+    <div class="game-card">
+      <div class="gc-accent" style="background:linear-gradient(90deg,var(--rose),var(--amber))"></div>
+      <div class="gc-head">
+        <div class="gc-ico" style="background:rgba(255,77,109,.1);border-color:rgba(255,77,109,.2);">🎤</div>
+        <div>
+          <div class="gc-title">6. Podcast Mini — "Saya Reporter Tulang!"</div>
+          <div class="gc-sub">Aktivitas komunikasi · 15 menit · Merekam + AR</div>
+        </div>
+      </div>
+      <div class="gc-desc">Siswa berperan sebagai reporter sains. Scan flashcard AR, pilih 3 tulang favorit, lalu rekam video/audio 60 detik menjelaskan fungsi dan fakta menarik tulang tersebut. Hasilnya di-upload ke Classroom sebagai produk pembelajaran.</div>
+      <div class="gc-steps">
+        <div class="gs"><div class="gs-dot" style="background:var(--rose)">1</div>Scan flashcard AR → amati dan pilih 3 tulang menarik</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--rose)">2</div>Riset cepat fungsi tulang tersebut dari anotasi AR</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--rose)">3</div>Rekam video/voice note 60 detik — jelaskan 3 tulang pilihan</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--rose)">4</div>Upload ke Classroom Assemblr EDU / Google Classroom</div>
+        <div class="gs"><div class="gs-dot" style="background:var(--rose)">5</div>Putar beberapa video terbaik di IFP → apresiasi bersama</div>
+      </div>
+      <div class="gc-tags">
+        <div class="gc-tag">⏱ 15 menit</div>
+        <div class="gc-tag">🎤 Berbicara</div>
+        <div class="gc-tag">📹 Rekam video</div>
+        <div class="gc-tag">🌟 Kreatif</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Rekomendasi kombinasi -->
+  <div class="callout cl-blue">
+    <div class="cal-ico">🗓️</div>
+    <div>
+      <div class="cal-t">Rekomendasi Kombinasi Aktivitas per Skenario Kelas</div>
+      <div class="cal-d">
+        <strong>Kelas besar (30+ siswa):</strong> Aktivitas 1 (Lomba Kelompok) + Aktivitas 2 (Hot Seat di IFP) + Aktivitas 5 (Puzzle offline)<br>
+        <strong>Kelas kecil (15–20 siswa):</strong> Aktivitas 3 (Buat Flashcard Sendiri) + Aktivitas 4 (Treasure Hunt) + Aktivitas 6 (Podcast Mini)<br>
+        <strong>HP terbatas:</strong> Aktivitas 5 (Puzzle) + Aktivitas 2 (Hot Seat, HP guru saja) + Aktivitas 1 (1 HP per 3 kelompok)
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════════════════════════════════════
+   TAB 4 — PENILAIAN & RUBRIK
+════════════════════════════════════════ -->
+<div class="tab-page" id="tab-penilaian">
+
+  <div class="sec-head">
+    <div class="sh-num">04</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--rose)"></div><div class="sh-tag" style="color:var(--rose)">Asesmen</div></div>
+      <div class="sh-title">Penilaian & Rubrik Holistik</div>
+      <div class="sh-desc">Framework penilaian yang mencakup produk, proses, dan karakter — selaras dengan Kurikulum Merdeka.</div>
+    </div>
+  </div>
+
+  <!-- Komponen nilai -->
+  <div class="overview-grid" style="margin-bottom:24px;">
+    <div class="ov-card" style="--ov-c:var(--blue)">
+      <div class="ov-ico">📝</div>
+      <div class="ov-val">40%</div>
+      <div class="ov-label">Kelengkapan Flashcard</div>
+    </div>
+    <div class="ov-card" style="--ov-c:var(--teal)">
+      <div class="ov-ico">🔍</div>
+      <div class="ov-val">25%</div>
+      <div class="ov-label">Keakuratan Nama Tulang</div>
+    </div>
+    <div class="ov-card" style="--ov-c:var(--violet)">
+      <div class="ov-ico">🤝</div>
+      <div class="ov-val">20%</div>
+      <div class="ov-label">Partisipasi & Kolaborasi</div>
+    </div>
+    <div class="ov-card" style="--ov-c:var(--amber)">
+      <div class="ov-ico">🎙️</div>
+      <div class="ov-val">15%</div>
+      <div class="ov-label">Presentasi / Produk AR</div>
+    </div>
+  </div>
+
+  <!-- Rubrik utama -->
+  <div class="phase">
+    <div class="phase-header">
+      <div class="ph-accent" style="background:rgba(255,77,109,.1);border:1px solid rgba(255,77,109,.15);">📊</div>
+      <div class="ph-info">
+        <div class="ph-phase" style="color:var(--rose)">Rubrik Penilaian</div>
+        <div class="ph-title">Rubrik 4 Komponen — Skala 1–4</div>
+        <div class="ph-sub">Skor 4 = Sangat Baik · 3 = Baik · 2 = Cukup · 1 = Perlu Bimbingan</div>
+      </div>
+    </div>
+    <div class="phase-body">
+      <div class="rubric-table">
+        <div class="rt-head" style="grid-template-columns:160px 1fr 1fr 1fr 1fr 60px;">
+          <div class="rth">Komponen</div>
+          <div class="rth">4 — Sangat Baik</div>
+          <div class="rth">3 — Baik</div>
+          <div class="rth">2 — Cukup</div>
+          <div class="rth">1 — Perlu Bimbingan</div>
+          <div class="rth">Bobot</div>
+        </div>
+        <div class="rt-row" style="grid-template-columns:160px 1fr 1fr 1fr 1fr 60px;">
+          <div class="rtc label">📝 Kelengkapan & Ketepatan Flashcard</div>
+          <div class="rtc">Semua kode tulang (8/8) dilengkapi dengan benar dan rapi</div>
+          <div class="rtc">6–7 dari 8 kode benar dan terbaca jelas</div>
+          <div class="rtc">4–5 kode benar, beberapa masih kosong atau salah</div>
+          <div class="rtc">Kurang dari 4 kode benar atau sebagian besar kosong</div>
+          <div class="rtc score"><span class="score-pill sp-4">40%</span></div>
+        </div>
+        <div class="rt-row" style="grid-template-columns:160px 1fr 1fr 1fr 1fr 60px;">
+          <div class="rtc label">🔍 Pengetahuan Nama & Fungsi Tulang</div>
+          <div class="rtc">Mampu menyebutkan nama dan fungsi 5+ tulang dengan tepat saat presentasi</div>
+          <div class="rtc">Mampu menyebutkan nama dan fungsi 3–4 tulang</div>
+          <div class="rtc">Hanya nama tulang yang disebutkan, fungsi belum dipahami</div>
+          <div class="rtc">Masih memerlukan bantuan untuk menyebutkan nama tulang</div>
+          <div class="rtc score"><span class="score-pill sp-3">25%</span></div>
+        </div>
+        <div class="rt-row" style="grid-template-columns:160px 1fr 1fr 1fr 1fr 60px;">
+          <div class="rtc label">🤝 Kolaborasi & Partisipasi Aktif</div>
+          <div class="rtc">Aktif berkontribusi, mengajak teman yang pasif, memberi ide dalam kelompok</div>
+          <div class="rtc">Berpartisipasi aktif dalam kelompok, melakukan bagian tugasnya</div>
+          <div class="rtc">Berpartisipasi namun lebih banyak menunggu arahan</div>
+          <div class="rtc">Tidak terlibat aktif, perlu dorongan terus-menerus</div>
+          <div class="rtc score"><span class="score-pill sp-2">20%</span></div>
+        </div>
+        <div class="rt-row" style="grid-template-columns:160px 1fr 1fr 1fr 1fr 60px;">
+          <div class="rtc label">🎙️ Presentasi / Produk AR</div>
+          <div class="rtc">Mempresentasikan dengan percaya diri, menampilkan AR di IFP, menjawab pertanyaan</div>
+          <div class="rtc">Mempresentasikan dengan baik, menggunakan AR sebagai alat bantu</div>
+          <div class="rtc">Presentasi singkat, AR digunakan namun penjelasan kurang lengkap</div>
+          <div class="rtc">Tidak mempresentasikan atau tidak menggunakan AR</div>
+          <div class="rtc score"><span class="score-pill sp-1">15%</span></div>
+        </div>
+      </div>
+
+      <!-- Kalkulator nilai -->
+      <div style="background:var(--mist);border-radius:12px;padding:18px;border:1px solid var(--border);margin-top:16px;">
+        <div style="font-size:13px;font-weight:800;color:var(--ink2);margin-bottom:12px;">🧮 Kalkulator Nilai Cepat</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px;">
+          <div>
+            <div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px;">Flashcard (40%)</div>
+            <select id="s1" onchange="calcScore()" style="width:100%;padding:7px;border:1px solid var(--border);border-radius:8px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;background:#fff;outline:none;">
+              <option value="4">4 – Sangat Baik</option><option value="3">3 – Baik</option><option value="2">2 – Cukup</option><option value="1">1 – Perlu Bimbingan</option>
+            </select>
+          </div>
+          <div>
+            <div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px;">Pengetahuan (25%)</div>
+            <select id="s2" onchange="calcScore()" style="width:100%;padding:7px;border:1px solid var(--border);border-radius:8px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;background:#fff;outline:none;">
+              <option value="4">4 – Sangat Baik</option><option value="3">3 – Baik</option><option value="2">2 – Cukup</option><option value="1">1 – Perlu Bimbingan</option>
+            </select>
+          </div>
+          <div>
+            <div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px;">Kolaborasi (20%)</div>
+            <select id="s3" onchange="calcScore()" style="width:100%;padding:7px;border:1px solid var(--border);border-radius:8px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;background:#fff;outline:none;">
+              <option value="4">4 – Sangat Baik</option><option value="3">3 – Baik</option><option value="2">2 – Cukup</option><option value="1">1 – Perlu Bimbingan</option>
+            </select>
+          </div>
+          <div>
+            <div style="font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-bottom:4px;">Presentasi (15%)</div>
+            <select id="s4" onchange="calcScore()" style="width:100%;padding:7px;border:1px solid var(--border);border-radius:8px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;background:#fff;outline:none;">
+              <option value="4">4 – Sangat Baik</option><option value="3">3 – Baik</option><option value="2">2 – Cukup</option><option value="1">1 – Perlu Bimbingan</option>
+            </select>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;background:#fff;border-radius:10px;padding:14px 18px;border:1px solid var(--border);">
+          <div style="flex:1;">
+            <div style="font-size:11px;color:var(--muted);font-weight:700;margin-bottom:2px;">Nilai Akhir (skala 100)</div>
+            <div style="font-family:'Playfair Display',serif;font-size:32px;font-weight:900;color:var(--navy);" id="finalScore">100</div>
+          </div>
+          <div style="flex:1;">
+            <div style="font-size:11px;color:var(--muted);font-weight:700;margin-bottom:2px;">Predikat</div>
+            <div style="font-size:18px;font-weight:800;" id="finalPred" style="color:var(--lime)">A — Sangat Baik</div>
+          </div>
+          <div style="flex:1;">
+            <div style="font-size:11px;color:var(--muted);font-weight:700;margin-bottom:2px;">Catatan Guru</div>
+            <div style="font-size:12px;color:var(--dim);" id="finalNote">Pertahankan semangat belajar!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bank soal evaluasi -->
+  <div class="sec-head" style="margin-top:32px;">
+    <div class="sh-num" style="font-size:36px;">Q</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--amber)"></div><div class="sh-tag" style="color:var(--amber)">Bank Soal</div></div>
+      <div class="sh-title">10 Pertanyaan Evaluasi Lisan & Tulis</div>
+      <div class="sh-desc">Gunakan untuk exit ticket, kuis singkat, atau diskusi akhir pembelajaran.</div>
+    </div>
+  </div>
+
+  <div class="qb-list">
+    <div class="qb-item">
+      <div class="qb-n">1</div>
+      <div class="qb-body">
+        <div class="qb-q">Dari model 3D AR yang kamu lihat, tulang mana yang letaknya paling atas dan berfungsi melindungi otak?</div>
+        <div class="qb-a">✓ Tengkorak (Cranium)</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(82,196,26,.1);border:1px solid rgba(82,196,26,.2);color:var(--lime2);">Mudah</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">2</div>
+      <div class="qb-body">
+        <div class="qb-q">Tulang apakah yang disebut tulang terpanjang dan terkuat dalam tubuh manusia? Di mana letaknya?</div>
+        <div class="qb-a">✓ Femur (Tulang Paha) — di bagian paha dari panggul ke lutut</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(82,196,26,.1);border:1px solid rgba(82,196,26,.2);color:var(--lime2);">Mudah</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">3</div>
+      <div class="qb-body">
+        <div class="qb-q">Dari flashcard AR, ada 2 tulang yang berada di bagian bawah kaki (betis). Apa nama keduanya? Mana yang lebih besar?</div>
+        <div class="qb-a">✓ Tibia (lebih besar, tulang kering) dan Fibula (lebih kecil, di sisi luar). Tibia lebih besar.</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(26,107,255,.08);border:1px solid rgba(26,107,255,.2);color:var(--blue2);">Sedang</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">4</div>
+      <div class="qb-body">
+        <div class="qb-q">Mengapa tulang rusuk (costae) berbentuk melengkung? Apa hubungannya dengan fungsinya?</div>
+        <div class="qb-a">✓ Bentuk melengkung membentuk "sangkar" (rib cage) yang melindungi jantung dan paru-paru sekaligus memberi ruang untuk mengembang saat bernapas</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(26,107,255,.08);border:1px solid rgba(26,107,255,.2);color:var(--blue2);">Sedang</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">5</div>
+      <div class="qb-body">
+        <div class="qb-q">Apa nama tulang penghubung antara bagian atas dan bawah tubuh yang terlihat di area pinggang pada model AR? Apa fungsinya?</div>
+        <div class="qb-a">✓ Pelvis (Tulang Panggul) — menopang berat badan bagian atas, melindungi organ di rongga perut bawah, dan menjadi penghubung kaki dengan tubuh</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(26,107,255,.08);border:1px solid rgba(26,107,255,.2);color:var(--blue2);">Sedang</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">6</div>
+      <div class="qb-body">
+        <div class="qb-q">Dari model AR, tulang belakang (columna vertebralis) terdiri dari beberapa bagian. Sebutkan minimal 3 bagian/nama ruas tulang belakang yang kamu ketahui!</div>
+        <div class="qb-a">✓ Vertebra cervicalis (leher), vertebra thoracica (dada), vertebra lumbalis (pinggang), os sacrum (kelangkang), os coccygis (ekor)</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(255,149,0,.08);border:1px solid rgba(255,149,0,.2);color:var(--amber2);">Sulit</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">7</div>
+      <div class="qb-body">
+        <div class="qb-q">Jika seseorang patah tulang femur, aktivitas apa yang paling terdampak? Mengapa tulang ini krusial untuk mobilitas?</div>
+        <div class="qb-a">✓ Berjalan, berlari, duduk, naik tangga — femur adalah penyangga beban tubuh saat berdiri dan bergerak. Tanpanya, lutut tidak bisa bergerak.</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(255,149,0,.08);border:1px solid rgba(255,149,0,.2);color:var(--amber2);">Sulit</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">8</div>
+      <div class="qb-body">
+        <div class="qb-q">Bandingkan: mana yang lebih banyak tulangnya — bayi baru lahir atau orang dewasa? Mengapa bisa berbeda?</div>
+        <div class="qb-a">✓ Bayi (270 tulang) lebih banyak dari dewasa (206 tulang). Seiring tumbuh, tulang-tulang kecil bergabung (fusi) menjadi satu tulang yang lebih besar — proses ini selesai sekitar usia 25 tahun.</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(255,149,0,.08);border:1px solid rgba(255,149,0,.2);color:var(--amber2);">Sulit</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">9</div>
+      <div class="qb-body">
+        <div class="qb-q">Setelah melihat model AR, sebutkan 2 perbedaan yang kamu lihat antara tulang di bagian atas tubuh dan tulang di bagian bawah tubuh!</div>
+        <div class="qb-a">✓ Jawaban bervariasi, misal: ukuran (kaki lebih besar), bentuk (lengan lebih ramping), fungsi (kaki menopang beban lebih besar)</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(26,107,255,.08);border:1px solid rgba(26,107,255,.2);color:var(--blue2);">Sedang</div>
+    </div>
+    <div class="qb-item">
+      <div class="qb-n">10</div>
+      <div class="qb-body">
+        <div class="qb-q">Menurut kamu, mengapa belajar rangka manusia menggunakan AR lebih menarik dibanding hanya melihat gambar di buku? Apa keuntungannya?</div>
+        <div class="qb-a">✓ Refleksi terbuka — siswa menyebut: bisa diputar, zoom in detail, terasa nyata, lebih mudah diingat, lebih menyenangkan, bisa dilihat dari berbagai sudut</div>
+      </div>
+      <div class="qb-diff" style="background:rgba(82,196,26,.1);border:1px solid rgba(82,196,26,.2);color:var(--lime2);">Refleksi</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════════════════════════════════════
+   TAB 5 — TIPS GURU
+════════════════════════════════════════ -->
+<div class="tab-page" id="tab-tips">
+
+  <div class="sec-head">
+    <div class="sh-num">05</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--amber)"></div><div class="sh-tag" style="color:var(--amber)">Panduan Pengajaran</div></div>
+      <div class="sh-title">Tips Praktis untuk Guru</div>
+      <div class="sh-desc">Kumpulan tips dari praktisi untuk memastikan pembelajaran berbasis AR berjalan optimal dan inklusif.</div>
+    </div>
+  </div>
+
+  <div class="tips-grid">
+    <div class="tip-card">
+      <div class="tc-ico">📱</div>
+      <div class="tc-body">
+        <div class="tc-t">Atasi Masalah "HP Terbatas"</div>
+        <div class="tc-d">Terapkan skema 1 HP per 2–3 siswa dengan rotasi peran: satu yang scan, satu yang catat, satu yang konfirmasi. Ini malah mendorong diskusi dan kolaborasi lebih baik.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">📡</div>
+      <div class="tc-body">
+        <div class="tc-t">Internet Lemot? Coba ini</div>
+        <div class="tc-d">Minta siswa download konten Assemblr EDU di rumah sebelum kelas. Atau siapkan hotspot dari HP guru sebagai backup. Cek koneksi 10 menit sebelum kelas dimulai.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">🔦</div>
+      <div class="tc-body">
+        <div class="tc-t">Pencahayaan = Kunci AR yang Stabil</div>
+        <div class="tc-d">AR bekerja lebih baik di ruangan terang. Hindari cahaya langsung ke QR (silau). Posisikan flashcard di atas meja dengan pencahayaan merata dari atas.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">🎯</div>
+      <div class="tc-body">
+        <div class="tc-t">Manfaatkan "Momen WOW" di Awal</div>
+        <div class="tc-d">Demo pertama guru scan QR adalah momen paling krusial. Reaksi pertama siswa saat melihat kerangka 3D muncul menentukan energi seluruh pembelajaran. Buat dramatis!</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">♿</div>
+      <div class="tc-body">
+        <div class="tc-t">Inklusi — Jika Ada Siswa Disabilitas</div>
+        <div class="tc-d">Siswa dengan gangguan penglihatan: dekatkan HP ke mata atau gunakan zoom max. Siswa dengan motorik terbatas: bantu memegang HP atau tugaskan peran pencatat. Semua bisa berpartisipasi.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">🧠</div>
+      <div class="tc-body">
+        <div class="tc-t">Hubungkan ke Koneksi Nyata</div>
+        <div class="tc-d">Tanyakan hal-hal yang bisa dirasakan sendiri: "Pegang rahangmu — itu tulang apa?" atau "Saat terjatuh, bagian mana yang sering sakit? Tulang apa yang ada di sana?" Ini membangun koneksi yang kuat dengan materi.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">📸</div>
+      <div class="tc-body">
+        <div class="tc-t">Dorong Siswa Foto & Dokumentasi</div>
+        <div class="tc-d">Minta siswa screenshot tampilan AR terbaik mereka — ini bisa jadi portofolio digital. Upload ke Classroom Assemblr EDU sebagai bukti aktivitas dan memudahkan penilaian.</div>
+      </div>
+    </div>
+    <div class="tip-card">
+      <div class="tc-ico">🔄</div>
+      <div class="tc-body">
+        <div class="tc-t">Flashcard Bisa Dipakai Berulang</div>
+        <div class="tc-d">Laminasi flashcard agar awet. Siswa bisa menggunakannya kembali untuk review di rumah, siswa tahun berikutnya bisa menggunakan flashcard yang sama, atau dipinjam untuk tugas.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Diferensiasi -->
+  <div class="sec-head" style="margin-top:8px;">
+    <div class="sh-num" style="font-size:36px;">∞</div>
+    <div class="sh-info">
+      <div class="sh-eyebrow"><div class="sh-bar" style="background:var(--lime)"></div><div class="sh-tag" style="color:var(--lime)">Diferensiasi Pembelajaran</div></div>
+      <div class="sh-title">Sesuaikan untuk Semua Level Siswa</div>
+    </div>
+  </div>
+
+  <div class="diff-grid">
+    <div class="diff-card" style="--dc:var(--lime)">
+      <div class="diff-level">🌱 Siswa yang Memerlukan Dukungan</div>
+      <div class="diff-title">Scaffolding Lebih Banyak</div>
+      <div class="diff-items">
+        <div class="di">Sediakan flashcard dengan lebih banyak huruf yang sudah terisi</div>
+        <div class="di">Beri daftar nama tulang yang bisa dicocokkan (word bank)</div>
+        <div class="di">Pasangkan dengan siswa yang lebih mahir (peer tutoring)</div>
+        <div class="di">Batasi hanya 4 tulang yang harus diisi (bukan 8)</div>
+        <div class="di">Guru menemani lebih intens dalam kelompok ini</div>
+      </div>
+    </div>
+    <div class="diff-card" style="--dc:var(--blue)">
+      <div class="diff-level">🌿 Siswa Rata-rata</div>
+      <div class="diff-title">Standar Aktivitas Normal</div>
+      <div class="diff-items">
+        <div class="di">Lengkapi semua 8 kode tulang dari flashcard AR</div>
+        <div class="di">Jawab 2–3 pertanyaan fungsi tulang secara lisan</div>
+        <div class="di">Berpartisipasi aktif dalam 1–2 aktivitas pendalaman</div>
+        <div class="di">Ikut presentasi kelompok di depan kelas</div>
+        <div class="di">Upload hasil ke Classroom Assemblr EDU</div>
+      </div>
+    </div>
+    <div class="diff-card" style="--dc:var(--violet)">
+      <div class="diff-level">🌳 Siswa Pengayaan</div>
+      <div class="diff-title">Tantangan Lebih Tinggi</div>
+      <div class="diff-items">
+        <div class="di">Buat flashcard AR versi sendiri di Editor Assemblr EDU</div>
+        <div class="di">Tambahkan 5+ tulang yang tidak ada di flashcard asli</div>
+        <div class="di">Riset dan tambahkan nama Latin setiap tulang</div>
+        <div class="di">Buat "mini laporan": fungsi + fakta unik 3 tulang</div>
+        <div class="di">Jadi tutor sebaya untuk membantu kelompok yang kesulitan</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Integrasi Kurikulum Merdeka -->
+  <div class="callout cl-teal">
+    <div class="cal-ico">📚</div>
+    <div>
+      <div class="cal-t">Integrasi Kurikulum Merdeka — Profil Pelajar Pancasila</div>
+      <div class="cal-d">
+        <strong>Mandiri:</strong> Siswa mengeksplorasi AR secara mandiri tanpa terus-menerus menunggu instruksi guru. &nbsp;|&nbsp;
+        <strong>Bernalar Kritis:</strong> Siswa memverifikasi jawaban dengan membandingkan AR vs pengetahuan sebelumnya. &nbsp;|&nbsp;
+        <strong>Kreatif:</strong> Aktivitas membuat flashcard AR versi sendiri di Editor Assemblr EDU. &nbsp;|&nbsp;
+        <strong>Bergotong Royong:</strong> Aktivitas kelompok dan peer tutoring mendorong kolaborasi aktif.
+      </div>
+    </div>
+  </div>
+
+  <div class="callout cl-amber">
+    <div class="cal-ico">📞</div>
+    <div>
+      <div class="cal-t">Butuh Bantuan Teknis atau Pelatihan Assemblr EDU?</div>
+      <div class="cal-d">Hubungi tim Assemblr EDU untuk sesi pelatihan guru (ACT — Assemblr Certified Teacher): <strong>edu@assemblrworld.com</strong> · WhatsApp: <strong>+62 851-5757-6127</strong> · Web: <strong>edu.assemblrworld.com</strong> · Lebih dari 11.500 guru sudah mengikuti pelatihan ACT!</div>
+    </div>
+  </div>
+
+</div>
+
+</div><!-- /main -->
+
+<footer class="footer">
+  <div class="fl">
+    <img src="https://cdn.prod.website-files.com/5df8a0c2f731a2a56ae02cf9/6840bbe025891fbaf89b12b3_logo.png" alt="Assemblr EDU">
+    <div class="fl-s">Panduan Aktivitas Guru · Flashcard AR Kerangka Manusia · edu.assemblrworld.com</div>
+  </div>
+  <div class="fr">© Assemblr EDU · edu@assemblrworld.com · +62 851-5757-6127</div>
+</footer>
+
+<script>
+/* TAB SYSTEM */
+function showTab(id, el){
+  document.querySelectorAll('.tab-page').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.tab,.flow-step').forEach(t=>t.classList.remove('on','active'));
+  document.getElementById('tab-'+id).classList.add('on');
+  if(el){
+    el.classList.add(el.classList.contains('tab') ? 'on' : 'active');
+    // Sync flow bar and tab nav
+    const map={persiapan:0,alur:1,aktivitas:2,penilaian:3,tips:4};
+    const tabs=document.querySelectorAll('.tab');
+    const flows=document.querySelectorAll('.flow-step');
+    if(tabs[map[id]]) tabs[map[id]].classList.add('on');
+    if(flows[map[id]]) flows[map[id]].classList.add('active');
+  }
+}
+
+/* SCORE CALCULATOR */
+function calcScore(){
+  const w=[.4,.25,.2,.15];
+  const vals=[
+    parseInt(document.getElementById('s1').value),
+    parseInt(document.getElementById('s2').value),
+    parseInt(document.getElementById('s3').value),
+    parseInt(document.getElementById('s4').value)
+  ];
+  const weighted = vals.reduce((sum,v,i)=>sum+v*w[i],0);
+  const final = Math.round((weighted/4)*100);
+  document.getElementById('finalScore').textContent = final;
+  const preds=[
+    {min:90,label:'A — Sangat Baik',color:'var(--lime2)',note:'Pertahankan semangat belajar!'},
+    {min:75,label:'B — Baik',color:'var(--blue)',note:'Terus tingkatkan eksplorasi AR!'},
+    {min:60,label:'C — Cukup',color:'var(--amber)',note:'Perlu bimbingan lebih intensif.'},
+    {min:0,label:'D — Perlu Bimbingan',color:'var(--rose)',note:'Perlu pendampingan khusus.'}
+  ];
+  const pred = preds.find(p=>final>=p.min);
+  document.getElementById('finalPred').textContent = pred.label;
+  document.getElementById('finalPred').style.color = pred.color;
+  document.getElementById('finalNote').textContent = pred.note;
+}
+calcScore();
+</script>
+</body>
+</html>
